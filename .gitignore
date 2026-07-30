@@ -1,0 +1,14 @@
+# Local note data
+notes_data.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.spec.user
